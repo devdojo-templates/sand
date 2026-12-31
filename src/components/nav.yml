@@ -1,0 +1,14 @@
+fields:
+    showName:
+        type: toggle
+        label: Show the name in the bar
+        default: "1"
+    links:
+        type: repeater
+        label: Navigation links
+        source: site.nav_links
+        item_label: label
+        add_button_label: Add link
+        sub_fields:
+            label: text
+            url: url

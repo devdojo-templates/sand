@@ -1,0 +1,13 @@
+<LayoutsMain :title="writing.title" :description="writing.description">
+    <SectionsEntryHeader
+        :title="writing.title"
+        :description="writing.description"
+        :metaOne="writing.dateFormatted"
+        :metaTwo="writing.readTime"
+        backLabel="All writing"
+        backUrl="/writing"
+    />
+    <SectionsEntryBody :content="writing.content"/>
+    <SectionsMoreEntries :items="entries" :current="writing.slug"/>
+    <SectionsConnect/>
+</LayoutsMain>

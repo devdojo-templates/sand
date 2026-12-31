@@ -1,0 +1,13 @@
+<LayoutsMain :title="project.title" :description="project.description">
+    <SectionsEntryHeader
+        :title="project.title"
+        :description="project.description"
+        :metaOne="project.kind"
+        :metaTwo="project.year"
+        backLabel="All projects"
+        backUrl="/projects"
+    />
+    <SectionsEntryBody :content="project.content"/>
+    <SectionsMoreProjects :items="entries" :current="project.slug"/>
+    <SectionsConnect/>
+</LayoutsMain>
